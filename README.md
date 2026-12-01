@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Sai Dharshini! 👋
 
-<!--
-**saidharshini2159/saidharshini2159** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+💻 I'm an aspiring software developer passionate about learning programming and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- HTML & CSS
+- Web Development
+- Computer Science Fundamentals
+
+🚀 I'm interested in building projects, improving my coding skills, and learning something new every day.
+
+🤝 Always excited to explore, experiment, and grow as a developer!
+
+**Let's connect and learn together!** ✨
+
+
